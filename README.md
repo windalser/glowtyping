@@ -43,7 +43,7 @@ file yourself on [VirusTotal](https://www.virustotal.com/).
 ## Free trial
 
 The full version works free for **14 days** — no card, no account. After that
-you'll need a one-time **$5** key to keep the border running; your settings stay
+you'll need a one-time **$6** key to keep the border running; your settings stay
 exactly as they are. Buy a key at [glowtyping.com](https://glowtyping.com).
 
 ## Activating your key
