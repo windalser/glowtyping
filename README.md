@@ -58,12 +58,20 @@ key works on up to **two** of your devices at the same time (say, your desktop
 and your laptop). To move the license to a new device, release it on the old one
 (tray menu) and activate the new one.
 
+## Start with Windows
+
+After its first run GlowTyping adds itself to your **startup apps**, so the
+border is back automatically after every reboot. Don't want that? Untick
+**Start with Windows** in the tray menu — GlowTyping will never turn it back on
+by itself. You can also see and manage the entry in Task Manager → **Startup
+apps**, like any other app; it's a standard per-user setting and needs no admin
+rights.
+
 ---
 
 ## Where GlowTyping keeps its files
 
-Everything lives in the **same folder as the executable** — nothing is written to
-the registry or scattered across your system:
+Your files live in the **same folder as the executable**:
 
 | File          | What it is                                                        |
 |---------------|-------------------------------------------------------------------|
@@ -71,8 +79,19 @@ the registry or scattered across your system:
 | `config.toml` | Your settings (border colors, width, transparency). Created on first run; edit it freely — changes apply live. |
 | `license.key` | The key file you drop in after purchase.                          |
 | `license.dat` | Created by the app after activation. Records that this device is activated (an anonymous device slot). Safe to keep; deleting it just means the app re-activates on next start. |
+| `trial.dat`   | Local trial state (start date). Created during the free trial. |
+
+Beyond the folder, GlowTyping keeps a few small **per-user registry values**: the
+standard **Start with Windows** startup entry (manage it in the tray menu or Task
+Manager → Startup apps), a marker remembering that startup was already set up
+(so your "no" is respected), and a copy of the local trial state. That's the
+complete list — nothing else touches the registry, and none of it contains
+personal data.
 
 ### Uninstalling
+
+First untick **Start with Windows** in the tray menu (otherwise Windows keeps a
+harmless leftover startup entry pointing to the deleted file). Then:
 
 - **On the free trial:** just delete the folder.
 - **With a paid key:** **deactivate it first** — right-click the tray icon and
