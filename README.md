@@ -109,7 +109,7 @@ run. Open it from the tray menu (**Edit config**) or in any text editor — chan
 are applied **live**, with no restart.
 
 ```toml
-border_width = 10   # border thickness, in pixels
+border_width = 12   # border thickness, in pixels
 opacity = 160       # transparency: 0 (invisible) … 255 (solid)
 poll_ms = 300       # safety poll interval; updates are mainly event-driven
 
