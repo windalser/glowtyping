@@ -149,14 +149,21 @@ GlowTyping is a keyboard utility, so the most important promise comes first:
 All it does is detect *which layout* is currently active (not the keys you press)
 and draw a colored border. That detection happens entirely on your machine.
 
-**The only time GlowTyping talks to the internet** is to activate and
-periodically validate your license. When it does, it sends to the license server
-**only**:
+**GlowTyping talks to the internet on exactly two occasions**, and never otherwise:
+
+**1. To activate and periodically validate your license.** It sends to the license
+server **only**:
 
 - your **license key**;
 - an **anonymous hardware ID** — a random identifier Windows generated when it was
   installed (`MachineGuid`). It is not tied to your name, account, or anything
   personal, and it's only used to count how many devices a key is active on.
+
+**2. When you click “Check for updates…” in the tray menu.** It reads the version
+number of the latest public release from GitHub and compares it with your own —
+the same public page your browser would open, and nothing is sent about you or
+your machine. There is **no automatic or background check**: if you never click
+that menu item, GlowTyping never contacts GitHub.
 
 That's the complete list. In particular, GlowTyping does **not** send your
 computer's name, your username, your files, your IP-based location, or anything
